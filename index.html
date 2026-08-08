@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demande de rendez-vous 💕</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ÉTAPE 1 -->
+  <div id="step1" class="card">
+    <div class="icon">🐶</div>
+    <h1>Tu veux sortir avec moi ?</h1>
+    <div class="buttons">
+      <button id="yesBtn" onclick="nextStep(2)">OUI 💕</button>
+      <button id="noBtn" onmouseover="moveNoButton()" onclick="moveNoButton()">Non 💔</button>
+    </div>
+  </div>
+
+  <!-- ÉTAPE 2 -->
+  <div id="step2" class="card hidden">
+    <div class="icon">😱</div>
+    <h1>ATTENDS T'AS VRAIMENT DIT OUI ??</h1>
+    <p>(J'étais tellement stressé !)</p>
+    <button onclick="nextStep(3)">D'accord d'accord ! ➔</button>
+  </div>
+
+  <!-- ÉTAPE 3 -->
+  <div id="step3" class="card hidden">
+    <h1>Alors... quand es-tu libre ?</h1>
+    <label>Choisis un Jour 📅 :</label>
+    <select id="day">
+      <option>Vendredi 14</option>
+      <option>Samedi 15</option>
+      <option>Dimanche 16</option>
+    </select>
+    <br><br>
+    <label>Quelle Heure ? ⏰ :</label>
+    <select id="time">
+      <option>18h00 - à l'heure 💕</option>
+      <option>19h00 - en retard avec classe 🕶️</option>
+      <option>20h00 - oiseau de nuit 🌙</option>
+    </select>
+    <br><br>
+    <button onclick="nextStep(4)">Fixer la date ! 💕</button>
+  </div>
+
+  <!-- ÉTAPE 4 -->
+  <div id="step4" class="card hidden">
+    <h1>De quoi a-t-on envie ?</h1>
+    <p>Choisis ton ambiance :</p>
+    <div class="food-grid">
+      <button onclick="selectFood('Pizza 🍕')">🍕 Pizza</button>
+      <button onclick="selectFood('Sushi 🍣')">🍣 Sushi</button>
+      <button onclick="selectFood('Burgers 🍔')">🍔 Burgers</button>
+      <button onclick="selectFood('Ramen 🍜')">🍜 Ramen</button>
+    </div>
+  </div>
+
+  <!-- ÉTAPE 5 -->
+  <div id="step5" class="card hidden">
+    <h1>Je suis content(e) que tu n'aies pas dit non !</h1>
+    <p id="finalDetails">Sois prêt(e), je passe te prendre 🚗</p>
+    <p class="ps">P.S. J'ai aussi pris des fleurs 🌸</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
