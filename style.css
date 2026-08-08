@@ -1,0 +1,102 @@
+body {
+  background-color: #ffe6ea;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 350px;
+}
+
+.hidden {
+  display: none;
+}
+
+.icon {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 14px;
+  color: #666;
+  display: block;
+  margin-top: 10px;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+button {
+  background-color: #ff4b72;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 8px 4px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+  background-color: #e03a5f;
+  transform: scale(1.05);
+}
+
+#noBtn {
+  background-color: #aaa;
+  position: absolute;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.food-grid button {
+  margin: 0;
+  padding: 15px 10px;
+  background-color: #fff0f3;
+  color: #ff4b72;
+  border: 2px solid #ff4b72;
+}
+
+.food-grid button:hover {
+  background-color: #ff4b72;
+  color: white;
+}
+
+.ps {
+  font-style: italic;
+  color: #888;
+  font-size: 13px;
+  margin-top: 20px;
+}
